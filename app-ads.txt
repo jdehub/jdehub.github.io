@@ -18,3 +18,5 @@ video.unrulymedia.com, 586616193, RESELLER
 smartadserver.com, 4111, RESELLER
 # PubMatic (approved 2026-12-02)
 pubmatic.com, 159856, DIRECT, 5d62403b186f2ace
+# OpenX (approved 2026-12-03)
+openx.com, 676070472, DIRECT, 6a698e2ec38604c6
